@@ -1,0 +1,40 @@
+.card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  max-width: 280px;
+}
+
+.image {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.info {
+  margin-top: 12px;
+}
+
+.title {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+
+.price {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.button {
+  background: #0070f3;
+  border: none;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: #0051a8;
+}
