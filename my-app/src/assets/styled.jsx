@@ -19,8 +19,8 @@ export const Botao = styled.button`
    `;
 export const Header = styled.header`
     text-align: center;
-    font-family: Arial, sans-serif;
-    background-color: #0e4881;
+    font-size: 1.5rem;
+    background-color: #6ba8e6;
     padding: 20px;
     margin: 20px;
     border: 1px solid #5eabcf;
