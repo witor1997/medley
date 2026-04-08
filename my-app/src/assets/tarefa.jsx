@@ -1,6 +1,4 @@
 import CardProduto from "../CardProduto";
-import React, { useState } from "react";
-
 
 
 
@@ -8,10 +6,11 @@ import React, { useState } from "react";
 function Tarefa() {
 
   return ( 
-    <div>
-      <CardProduto nome="Procurando o seu próximo iPhone? 📱 Temos o iPhone PROMAX em estoque com condições imperdíveis!"
-      
-      preco="785,00"
+    <>
+      <CardProduto 
+      nome="iphone16promax"
+      descricao="Procurando o seu próximo iPhone? 📱 Temos o iPhone PROMAX em estoque com condições imperdíveis!"
+     preco="785,00"
        disponivel={true} />
       
       <CardProduto nome="iphone 15 max"
@@ -19,8 +18,7 @@ function Tarefa() {
        preco="20000" 
        disponivel={false} />
 
-    </div>
-  )
-}
+    </>
+);}
 
 export default Tarefa;

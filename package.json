@@ -1,5 +1,6 @@
 {
   "dependencies": {
+    "@emotion/react": "^11.14.0",
     "styled-components": "^6.3.12"
   }
 }
