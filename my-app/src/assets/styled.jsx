@@ -9,7 +9,7 @@ export const Card = styled.div`
 `;
 
 export const Botao = styled.button`
-    background-color: ${props => props.disponivel ? "#198754" : "#H6c757d"};
+    background-color: ${props => props.disponivel ? "#198754" : "#6c757d"};
     color: white;
     border: none;
     padding: 10px 20px;

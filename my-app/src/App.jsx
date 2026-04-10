@@ -13,9 +13,8 @@ const produtos = [
   },
   {
     id: 2,
-    nome: "iPhone 15 Max",
-    descricao:
-      "Detalhes: acompanha caixa original, cabo USB-C, brindes, capas de silicone e película de vidro",
+    nome: "iPhone 15  PRO Max",
+    descricao: "acompanha caixa original, cabo USB-C, brindes, capas de silicone e película de vidro",
     preco: "20.000",
     disponivel: false,
   },
